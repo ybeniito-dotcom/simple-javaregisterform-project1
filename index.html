@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-purple-100 flex items-center justify-center min-h-screen">
+    <div class="w-full max-w-md bg-white p-8 rounded-lg shadow-md">
+        <h2 class="text-2xl font-bold mb-6 text-center text-gray-800">Register</h2>        
+        <form id="registrationForm" class="space-y-4" novalidate>           
+            <div>
+                <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+                <input type="text" id="name" 
+                    class="mt-1 block w-full px-3 py-2 border border-black rounded-md shadow-lg focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
+                    placeholder="Name">
+                <p id="nameError" class="mt-1 text-xs text-red-500 hidden">Name should not be empty.</p>
+            </div>
+            <div>
+                <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                <input type="email" id="email" 
+                    class="mt-1 block w-full px-3 py-2 border border-black rounded-md shadow-lg focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
+                    placeholder="name@example.com">
+                <p id="emailError" class="mt-1 text-xs text-red-500 hidden">Enter a valid email address.</p>
+            </div>
+            <div>
+                <label for="password" class="block text-sm font-medium text-gray-700">Password</label>
+                <input type="password" id="password" 
+                    class="mt-1 block w-full px-3 py-2 border border-black rounded-md shadow-lg focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
+                    placeholder="••••••">
+                <p id="passwordError" class="mt-1 text-xs text-red-500 hidden">Password must be at least 6 characters.</p>
+            </div>
+            <button type="submit" id="submitBtn" disabled
+                class="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-gray-400 cursor-not-allowed transition-colors duration-200">
+                Sign Up
+            </button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
